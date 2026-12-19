@@ -86,8 +86,8 @@
 <br />
 <br />
 
-<!-- LIVE CONTRIBUTION CHART -->
-<img src="https://ghchart.rshah.org/38BDF8/Jishnu2608" width="94%" alt="Jishnu2608's GitHub Contribution Chart" />
+<!-- KPI & IMPACT STRIP -->
+<img src="./assets/kpi-strip.svg" width="98%" alt="Engineering KPI and Impact Strip" />
 
 <br />
 <br />
