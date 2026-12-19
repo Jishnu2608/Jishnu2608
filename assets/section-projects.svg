@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 54" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ruleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.15"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="14" width="34" height="24" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="17" y="30" class="mono" font-size="11" font-weight="700" fill="#34D399" text-anchor="middle">03</text>
+  <text x="48" y="32" class="sans" font-size="19" font-weight="700" fill="#F1F5F9" letter-spacing="-0.3">What I Build &amp; Explore</text>
+  <text x="998" y="30" class="mono" font-size="10.5" font-weight="600" fill="#64748B" text-anchor="end" letter-spacing="1.4">CORE DOMAINS</text>
+  <rect x="0" y="49" width="1000" height="1.5" rx="0.75" fill="url(#ruleGrad)"/>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 124" width="100%" height="100%">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+
+    <linearGradient id="waveA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.20"/>
+    </linearGradient>
+
+    <linearGradient id="waveB" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <linearGradient id="topHairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.65"/>
+      <stop offset="70%" stop-color="#34D399" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="footClip">
+      <rect x="1" y="1" width="998" height="122" rx="16"/>
+    </clipPath>
+
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes shimmer {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+      .glow { animation: shimmer 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1000" height="124" fill="url(#footBg)"/>
+    <line x1="0" y1="1.5" x2="1000" y2="1.5" stroke="url(#topHairline)" stroke-width="1.5"/>
+
+    <!-- Layered ambient waves -->
+    <path d="M 0 86 Q 160 54 340 82 T 690 78 T 1000 66 L 1000 124 L 0 124 Z" fill="url(#waveB)" class="glow"/>
+    <path d="M 0 98 Q 200 72 410 96 T 820 84 T 1000 94 L 1000 124 L 0 124 Z" fill="url(#waveA)"/>
+
+    <text x="500" y="48" class="sans" font-size="14" font-weight="600" fill="#E2E8F0" text-anchor="middle" letter-spacing="0.2">
+      Thanks for visiting my profile — star a repo if something sparks an idea.
+    </text>
+    <text x="500" y="70" class="mono" font-size="10.5" fill="#64748B" text-anchor="middle" letter-spacing="1.4">
+      DATA · AI · SYSTEMS  //  JISHNUDEEP BORAH  ·  @JISHNU2608
+    </text>
+  </g>
+
+  <rect x="1" y="1" width="998" height="122" rx="16" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+</svg>

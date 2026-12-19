@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 118" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+    <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#818CF8"/>
+      <stop offset="70%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      @keyframes flowDash {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      .dash-flow { animation: flowDash 1.4s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="998.5" height="116.5" rx="16" fill="url(#pipeBg)" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Animated Flow Connectors -->
+  <line x1="230" y1="59" x2="275" y2="59" stroke="url(#flowLine)" stroke-width="2" stroke-dasharray="6 6" class="dash-flow"/>
+  <line x1="475" y1="59" x2="525" y2="59" stroke="url(#flowLine)" stroke-width="2" stroke-dasharray="6 6" class="dash-flow"/>
+  <line x1="725" y1="59" x2="770" y2="59" stroke="url(#flowLine)" stroke-width="2" stroke-dasharray="6 6" class="dash-flow"/>
+
+  <!-- Step 1: INGEST -->
+  <g transform="translate(24, 19)">
+    <rect x="0" y="0" width="206" height="80" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="22" cy="24" r="5" fill="#38BDF8"/>
+    <text x="36" y="28" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1">01 · INGEST</text>
+    <text x="20" y="50" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Raw Data &amp; Signals</text>
+    <text x="20" y="67" class="mono" font-size="10" fill="#64748B">SQL · APIs · Spark</text>
+  </g>
+
+  <!-- Step 2: ANALYZE -->
+  <g transform="translate(275, 19)">
+    <rect x="0" y="0" width="200" height="80" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="22" cy="24" r="5" fill="#818CF8"/>
+    <text x="36" y="28" class="mono" font-size="10.5" font-weight="700" fill="#818CF8" letter-spacing="1">02 · ANALYZE</text>
+    <text x="20" y="50" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Patterns &amp; Models</text>
+    <text x="20" y="67" class="mono" font-size="10" fill="#64748B">Python · Pandas · AI</text>
+  </g>
+
+  <!-- Step 3: VISUALIZE -->
+  <g transform="translate(525, 19)">
+    <rect x="0" y="0" width="200" height="80" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="22" cy="24" r="5" fill="#34D399"/>
+    <text x="36" y="28" class="mono" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="1">03 · VISUALIZE</text>
+    <text x="20" y="50" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Clarity &amp; Dashboards</text>
+    <text x="20" y="67" class="mono" font-size="10" fill="#64748B">Power BI · Next.js</text>
+  </g>
+
+  <!-- Step 4: SHIP -->
+  <g transform="translate(770, 19)">
+    <rect x="0" y="0" width="206" height="80" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="22" cy="24" r="5" fill="#FBBF24"/>
+    <text x="36" y="28" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24" letter-spacing="1">04 · SHIP</text>
+    <text x="20" y="50" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Scalable Products</text>
+    <text x="20" y="67" class="mono" font-size="10" fill="#64748B">AWS · GCP · Vercel</text>
+  </g>
+</svg>
