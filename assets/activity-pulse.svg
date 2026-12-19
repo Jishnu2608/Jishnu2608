@@ -18,7 +18,30 @@
         from { stroke-dashoffset: 24; }
         to { stroke-dashoffset: 0; }
       }
-      .dash-flow { animation: flowDash 1.4s linear infinite; }
+      @keyframes packet1 {
+        0% { transform: translateX(0px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(45px); opacity: 0; }
+      }
+      @keyframes packet2 {
+        0% { transform: translateX(0px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(50px); opacity: 0; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.25); }
+      }
+      .dash-flow { animation: flowDash 1.2s linear infinite; }
+      .pkt-a { animation: packet1 1.8s ease-in-out infinite; }
+      .pkt-b { animation: packet2 1.8s ease-in-out infinite 0.55s; }
+      .pkt-c { animation: packet1 1.8s ease-in-out infinite 1.1s; }
+      .node-dot { transform-box: fill-box; transform-origin: center; animation: dotPulse 2.4s ease-in-out infinite; }
+      .nd2 { animation-delay: 0.6s; }
+      .nd3 { animation-delay: 1.2s; }
+      .nd4 { animation-delay: 1.8s; }
     </style>
   </defs>
 
@@ -29,10 +52,15 @@
   <line x1="475" y1="59" x2="525" y2="59" stroke="url(#flowLine)" stroke-width="2" stroke-dasharray="6 6" class="dash-flow"/>
   <line x1="725" y1="59" x2="770" y2="59" stroke="url(#flowLine)" stroke-width="2" stroke-dasharray="6 6" class="dash-flow"/>
 
+  <!-- Gliding Data Packets -->
+  <circle cx="230" cy="59" r="3.5" fill="#38BDF8" class="pkt-a"/>
+  <circle cx="475" cy="59" r="3.5" fill="#818CF8" class="pkt-b"/>
+  <circle cx="725" cy="59" r="3.5" fill="#34D399" class="pkt-c"/>
+
   <!-- Step 1: INGEST -->
   <g transform="translate(24, 19)">
     <rect x="0" y="0" width="206" height="80" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="22" cy="24" r="5" fill="#38BDF8"/>
+    <circle cx="22" cy="24" r="5" fill="#38BDF8" class="node-dot"/>
     <text x="36" y="28" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1">01 · INGEST</text>
     <text x="20" y="50" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Raw Data &amp; Signals</text>
     <text x="20" y="67" class="mono" font-size="10" fill="#64748B">SQL · APIs · Spark</text>
@@ -41,7 +69,7 @@
   <!-- Step 2: ANALYZE -->
   <g transform="translate(275, 19)">
     <rect x="0" y="0" width="200" height="80" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="22" cy="24" r="5" fill="#818CF8"/>
+    <circle cx="22" cy="24" r="5" fill="#818CF8" class="node-dot nd2"/>
     <text x="36" y="28" class="mono" font-size="10.5" font-weight="700" fill="#818CF8" letter-spacing="1">02 · ANALYZE</text>
     <text x="20" y="50" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Patterns &amp; Models</text>
     <text x="20" y="67" class="mono" font-size="10" fill="#64748B">Python · Pandas · AI</text>
@@ -50,7 +78,7 @@
   <!-- Step 3: VISUALIZE -->
   <g transform="translate(525, 19)">
     <rect x="0" y="0" width="200" height="80" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="22" cy="24" r="5" fill="#34D399"/>
+    <circle cx="22" cy="24" r="5" fill="#34D399" class="node-dot nd3"/>
     <text x="36" y="28" class="mono" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="1">03 · VISUALIZE</text>
     <text x="20" y="50" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Clarity &amp; Dashboards</text>
     <text x="20" y="67" class="mono" font-size="10" fill="#64748B">Power BI · Next.js</text>
@@ -59,7 +87,7 @@
   <!-- Step 4: SHIP -->
   <g transform="translate(770, 19)">
     <rect x="0" y="0" width="206" height="80" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="22" cy="24" r="5" fill="#FBBF24"/>
+    <circle cx="22" cy="24" r="5" fill="#FBBF24" class="node-dot nd4"/>
     <text x="36" y="28" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24" letter-spacing="1">04 · SHIP</text>
     <text x="20" y="50" class="sans" font-size="13.5" font-weight="700" fill="#F1F5F9">Scalable Products</text>
     <text x="20" y="67" class="mono" font-size="10" fill="#64748B">AWS · GCP · Vercel</text>

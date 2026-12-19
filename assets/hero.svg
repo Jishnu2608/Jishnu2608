@@ -7,19 +7,19 @@
     </linearGradient>
 
     <radialGradient id="auraBlue" cx="18%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.05"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="auraIndigo" cx="85%" cy="80%" r="52%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20"/>
-      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.04"/>
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.05"/>
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="auraEmerald" cx="72%" cy="15%" r="35%">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.10"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
 
@@ -35,6 +35,12 @@
       <stop offset="100%" stop-color="#34D399" stop-opacity="0.2"/>
     </linearGradient>
 
+    <linearGradient id="shimmerBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
       <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9"/>
@@ -43,12 +49,12 @@
 
     <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.9"/>
     </linearGradient>
 
     <linearGradient id="barGradAlt" x1="0%" y1="100%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.9"/>
     </linearGradient>
 
     <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
@@ -59,52 +65,75 @@
       <rect x="1" y="1" width="998" height="298" rx="18"/>
     </clipPath>
 
+    <clipPath id="accentClip">
+      <rect x="52" y="160" width="210" height="3" rx="1.5"/>
+    </clipPath>
+
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
       @keyframes pulseAura {
-        0%, 100% { opacity: 0.75; }
+        0%, 100% { opacity: 0.72; }
         50% { opacity: 1; }
       }
       @keyframes blinkDot {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
+        50% { opacity: 0.3; }
       }
       @keyframes barBreathe {
-        0%, 100% { transform: scaleY(0.88); }
-        50% { transform: scaleY(1.06); }
+        0%, 100% { transform: scaleY(0.84); }
+        50% { transform: scaleY(1.08); }
       }
-      .aura { animation: pulseAura 6s ease-in-out infinite; }
-      .status-dot { animation: blinkDot 2.2s ease-in-out infinite; }
-      .bar { transform-box: fill-box; transform-origin: bottom; animation: barBreathe 3.2s ease-in-out infinite; }
-      .b2 { animation-delay: 0.3s; }
-      .b3 { animation-delay: 0.6s; }
-      .b4 { animation-delay: 0.9s; }
-      .b5 { animation-delay: 1.2s; }
-      .b6 { animation-delay: 1.5s; }
+      @keyframes shimmerSweep {
+        0% { transform: translateX(-120px); }
+        100% { transform: translateX(300px); }
+      }
+      @keyframes topEdgeSweep {
+        0% { transform: translateX(-260px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(1020px); opacity: 0; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .aura { animation: pulseAura 5.5s ease-in-out infinite; }
+      .status-dot { animation: blinkDot 2.1s ease-in-out infinite; }
+      .bar { transform-box: fill-box; transform-origin: bottom; animation: barBreathe 2.8s ease-in-out infinite; }
+      .b2 { animation-delay: 0.25s; }
+      .b3 { animation-delay: 0.50s; }
+      .b4 { animation-delay: 0.75s; }
+      .b5 { animation-delay: 1.00s; }
+      .b6 { animation-delay: 1.25s; }
+      .shimmer { animation: shimmerSweep 3.4s ease-in-out infinite; }
+      .top-sweep { animation: topEdgeSweep 5s ease-in-out infinite; }
+      .orbit-ring { transform-origin: 171px 20px; animation: spinSlow 14s linear infinite; }
     </style>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Base obsidian surface -->
     <rect x="0" y="0" width="1000" height="300" fill="url(#bgGrad)"/>
     <rect x="0" y="0" width="1000" height="300" fill="url(#dotGrid)"/>
 
-    <!-- Ambient aura glows -->
     <g class="aura">
       <rect x="0" y="0" width="1000" height="300" fill="url(#auraBlue)"/>
       <rect x="0" y="0" width="1000" height="300" fill="url(#auraIndigo)"/>
       <rect x="0" y="0" width="1000" height="300" fill="url(#auraEmerald)"/>
     </g>
 
-    <!-- Subtle top shimmer edge -->
-    <line x1="120" y1="1.5" x2="540" y2="1.5" stroke="url(#accentLine)" stroke-width="2" stroke-opacity="0.7"/>
+    <!-- Animated top edge shimmer -->
+    <rect x="0" y="1" width="220" height="2" fill="url(#shimmerBeam)" class="top-sweep"/>
 
     <!-- Decorative right-side data telemetry panel -->
     <g transform="translate(755, 68)">
-      <rect x="0" y="0" width="195" height="164" rx="14" fill="#0F172A" fill-opacity="0.72" stroke="#1E293B" stroke-width="1"/>
+      <rect x="0" y="0" width="195" height="164" rx="14" fill="#0F172A" fill-opacity="0.74" stroke="#1E293B" stroke-width="1"/>
       <circle cx="20" cy="20" r="3.2" fill="#34D399" class="status-dot"/>
       <text x="30" y="24" class="mono" font-size="10" fill="#94A3B8" letter-spacing="1.2">SIGNAL // LIVE</text>
+
+      <!-- Rotating mini orbital indicator -->
+      <circle cx="171" cy="20" r="7.5" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 3" class="orbit-ring"/>
+      <circle cx="171" cy="20" r="2.2" fill="#38BDF8"/>
 
       <!-- Animated mini analytics bars -->
       <rect class="bar" x="22" y="96" width="16" height="36" rx="4" fill="url(#barGrad)"/>
@@ -114,7 +143,6 @@
       <rect class="bar b5" x="126" y="48" width="16" height="84" rx="4" fill="url(#barGrad)"/>
       <rect class="bar b6" x="152" y="68" width="16" height="64" rx="4" fill="url(#barGradAlt)"/>
 
-      <!-- Baseline & footer label -->
       <line x1="18" y1="133" x2="177" y2="133" stroke="#334155" stroke-width="1"/>
       <text x="20" y="150" class="mono" font-size="9.5" fill="#64748B">UTC+05:30</text>
       <text x="175" y="150" class="mono" font-size="9.5" fill="#38BDF8" text-anchor="end">@Jishnu2608</text>
@@ -130,8 +158,11 @@
     <!-- Main Name Display -->
     <text x="52" y="142" class="sans" font-size="56" font-weight="800" fill="url(#titleGrad)" letter-spacing="-1.6">Jishnudeep Borah</text>
 
-    <!-- Accent Gradient Rule -->
+    <!-- Accent Gradient Rule + Shimmer -->
     <rect x="52" y="160" width="210" height="3" rx="1.5" fill="url(#accentLine)"/>
+    <g clip-path="url(#accentClip)">
+      <rect x="52" y="160" width="72" height="3" fill="url(#shimmerBeam)" class="shimmer"/>
+    </g>
 
     <!-- Role Line -->
     <text x="52" y="196" class="sans" font-size="19" font-weight="500" fill="#CBD5E1" letter-spacing="0.2">
@@ -156,6 +187,5 @@
     </g>
   </g>
 
-  <!-- Crisp outer border -->
   <rect x="1" y="1" width="998" height="298" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.2"/>
 </svg>

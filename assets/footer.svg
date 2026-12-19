@@ -7,15 +7,15 @@
     </linearGradient>
 
     <linearGradient id="waveA" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.20"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.22"/>
     </linearGradient>
 
     <linearGradient id="waveB" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.12"/>
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.14"/>
     </linearGradient>
 
     <linearGradient id="topHairline" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -33,11 +33,16 @@
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      @keyframes shimmer {
-        0%, 100% { opacity: 0.7; }
-        50% { opacity: 1; }
+      @keyframes waveDriftA {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-500px); }
       }
-      .glow { animation: shimmer 4s ease-in-out infinite; }
+      @keyframes waveDriftB {
+        0% { transform: translateX(-500px); }
+        100% { transform: translateX(0px); }
+      }
+      .wave-a { animation: waveDriftA 11s linear infinite; }
+      .wave-b { animation: waveDriftB 15s linear infinite; }
     </style>
   </defs>
 
@@ -45,9 +50,9 @@
     <rect x="0" y="0" width="1000" height="124" fill="url(#footBg)"/>
     <line x1="0" y1="1.5" x2="1000" y2="1.5" stroke="url(#topHairline)" stroke-width="1.5"/>
 
-    <!-- Layered ambient waves -->
-    <path d="M 0 86 Q 160 54 340 82 T 690 78 T 1000 66 L 1000 124 L 0 124 Z" fill="url(#waveB)" class="glow"/>
-    <path d="M 0 98 Q 200 72 410 96 T 820 84 T 1000 94 L 1000 124 L 0 124 Z" fill="url(#waveA)"/>
+    <!-- Seamless looping waves (1500px wide, 500px period) -->
+    <path class="wave-b" d="M 0 86 Q 125 60 250 86 T 500 86 T 750 86 T 1000 86 T 1250 86 T 1500 86 L 1500 124 L 0 124 Z" fill="url(#waveB)"/>
+    <path class="wave-a" d="M 0 96 Q 125 74 250 96 T 500 96 T 750 96 T 1000 96 T 1250 96 T 1500 96 L 1500 124 L 0 124 Z" fill="url(#waveA)"/>
 
     <text x="500" y="48" class="sans" font-size="14" font-weight="600" fill="#E2E8F0" text-anchor="middle" letter-spacing="0.2">
       Thanks for visiting my profile — star a repo if something sparks an idea.

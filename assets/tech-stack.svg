@@ -35,6 +35,15 @@
       .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
       .pill-bg { fill: #111827; stroke: #1E293B; stroke-width: 1; }
       .pill-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12.5px; font-weight: 600; fill: #E2E8F0; }
+      @keyframes stackGlow {
+        0%, 100% { opacity: 0.6; }
+        50% { opacity: 1; }
+      }
+      .sg { animation: stackGlow 4.5s ease-in-out infinite; }
+      .sg2 { animation-delay: 0.9s; }
+      .sg3 { animation-delay: 1.8s; }
+      .sg4 { animation-delay: 2.7s; }
+      .sg5 { animation-delay: 3.6s; }
     </style>
   </defs>
 
@@ -42,7 +51,7 @@
   <!-- Card 1: Languages -->
   <g transform="translate(0, 0)">
     <rect x="0.75" y="0.75" width="488.5" height="112" rx="16" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1.2"/>
-    <rect x="0.75" y="0.75" width="488.5" height="112" rx="16" fill="url(#glowBlue)"/>
+    <rect x="0.75" y="0.75" width="488.5" height="112" rx="16" fill="url(#glowBlue)" class="sg"/>
     <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">LANGUAGES</text>
     <text x="466" y="30" class="mono" font-size="10" fill="#64748B" text-anchor="end">04</text>
     <line x1="24" y1="42" x2="466" y2="42" stroke="#1E293B" stroke-width="1"/>
@@ -69,7 +78,7 @@
   <!-- Card 2: Data & Analytics -->
   <g transform="translate(508, 0)">
     <rect x="0.75" y="0.75" width="491.25" height="112" rx="16" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1.2"/>
-    <rect x="0.75" y="0.75" width="491.25" height="112" rx="16" fill="url(#glowAmber)"/>
+    <rect x="0.75" y="0.75" width="491.25" height="112" rx="16" fill="url(#glowAmber)" class="sg sg2"/>
     <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24" letter-spacing="1.2">DATA &amp; ANALYTICS</text>
     <text x="468" y="30" class="mono" font-size="10" fill="#64748B" text-anchor="end">05</text>
     <line x1="24" y1="42" x2="468" y2="42" stroke="#1E293B" stroke-width="1"/>
@@ -101,7 +110,7 @@
   <!-- Card 3: Cloud & Databases -->
   <g transform="translate(0, 129)">
     <rect x="0.75" y="0.75" width="488.5" height="112" rx="16" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1.2"/>
-    <rect x="0.75" y="0.75" width="488.5" height="112" rx="16" fill="url(#glowIndigo)"/>
+    <rect x="0.75" y="0.75" width="488.5" height="112" rx="16" fill="url(#glowIndigo)" class="sg sg3"/>
     <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#818CF8" letter-spacing="1.2">CLOUD &amp; DATABASES</text>
     <text x="466" y="30" class="mono" font-size="10" fill="#64748B" text-anchor="end">05</text>
     <line x1="24" y1="42" x2="466" y2="42" stroke="#1E293B" stroke-width="1"/>
@@ -132,7 +141,7 @@
   <!-- Card 4: Web & Frameworks -->
   <g transform="translate(508, 129)">
     <rect x="0.75" y="0.75" width="491.25" height="112" rx="16" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1.2"/>
-    <rect x="0.75" y="0.75" width="491.25" height="112" rx="16" fill="url(#glowEmerald)"/>
+    <rect x="0.75" y="0.75" width="491.25" height="112" rx="16" fill="url(#glowEmerald)" class="sg sg4"/>
     <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="1.2">WEB &amp; FRAMEWORKS</text>
     <text x="468" y="30" class="mono" font-size="10" fill="#64748B" text-anchor="end">05</text>
     <line x1="24" y1="42" x2="468" y2="42" stroke="#1E293B" stroke-width="1"/>
@@ -163,7 +172,7 @@
   <!-- ROW 3: Tools & Platforms (Full Width Feature Card) -->
   <g transform="translate(0, 258)">
     <rect x="0.75" y="0.75" width="998.5" height="110" rx="16" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1.2"/>
-    <rect x="0.75" y="0.75" width="998.5" height="110" rx="16" fill="url(#glowRose)"/>
+    <rect x="0.75" y="0.75" width="998.5" height="110" rx="16" fill="url(#glowRose)" class="sg sg5"/>
     <text x="24" y="30" class="mono" font-size="10.5" font-weight="700" fill="#FB7185" letter-spacing="1.2">TOOLS &amp; PLATFORMS</text>
     <text x="974" y="30" class="mono" font-size="10" fill="#64748B" text-anchor="end">05 · WORKFLOW</text>
     <line x1="24" y1="42" x2="974" y2="42" stroke="#1E293B" stroke-width="1"/>
