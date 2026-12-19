@@ -86,8 +86,8 @@
 <br />
 <br />
 
-<!-- CONTRIBUTION HEATMAP (GITSKINS) -->
-<img src="https://www.gitskins.com/api/section/heatmap?username=Jishnu2608&theme=studio&style=aura" width="98%" alt="GitHub Contribution Heatmap — GitSkins" />
+<!-- LIVE CONTRIBUTION CHART -->
+<img src="https://ghchart.rshah.org/38BDF8/Jishnu2608" width="94%" alt="Jishnu2608's GitHub Contribution Chart" />
 
 <br />
 <br />
