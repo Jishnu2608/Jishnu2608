@@ -86,8 +86,8 @@
 <br />
 <br />
 
-<!-- CONTRIBUTION MOMENTUM GRAPH -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jishnu2608&bg_color=0B0F19&color=94A3B8&line=38BDF8&point=34D399&area=true&area_color=38BDF8&hide_border=true&custom_title=Contribution%20Momentum" width="98%" alt="GitHub Contribution Activity Graph" />
+<!-- CONTRIBUTION HEATMAP (GITSKINS) -->
+<img src="https://www.gitskins.com/api/section/heatmap?username=Jishnu2608&theme=studio&style=aura" width="98%" alt="GitHub Contribution Heatmap — GitSkins" />
 
 <br />
 <br />
