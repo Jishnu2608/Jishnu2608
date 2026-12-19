@@ -74,7 +74,7 @@
 <div align="center">
 
 <!-- PROFILE SUMMARY HERO CARD -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jishnu2608&theme=github_dark" width="98%" alt="GitHub Profile Details Summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jishnu2608&theme=github_dark&name=Jishnu2608" width="98%" alt="GitHub Profile Details Summary" />
 
 <br />
 
