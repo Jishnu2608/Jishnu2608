@@ -117,9 +117,10 @@
   Once you push this repo to github.com/Jishnu2608/Jishnu2608 and let
   ".github/workflows/snake.yml" run once, uncomment the block below:
 
+  -->
+
 <br />
 <img src="https://raw.githubusercontent.com/Jishnu2608/Jishnu2608/output/github-contribution-grid-snake-dark.svg" width="98%" alt="Contribution Snake Animation" />
--->
 
 </div>
 
